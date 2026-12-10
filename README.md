@@ -4,8 +4,8 @@
 Projektalapú egyetemi kurzus (Rendszerfejlesztés technológiája) keretében készülő konténerizált webalkalmazás.
 
 ## 👥 Csapattagok és felelősségi körök
-* **1. fő ():** Felhasználókezelés, Könyvespolc CRUD, ISBN validáció, könyv törlési szabályok.
-* **2. fő ():** Kölcsönzési folyamat (igénylés, jóváhagyás, visszavétel), késedelmi logika.
+* **1. fő (Zavanyi Amina):** Felhasználókezelés, Könyvespolc CRUD, ISBN validáció, könyv törlési szabályok.
+* **2. fő (Dobrai Viktória):** Kölcsönzési folyamat (igénylés, jóváhagyás, visszavétel), késedelmi logika.
 
 ## 🛠️ Technológiai stack
 * **Backend:** Java 21, Spring Boot 3.4
