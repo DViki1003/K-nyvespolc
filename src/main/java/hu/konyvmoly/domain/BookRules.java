@@ -4,7 +4,11 @@ public class BookRules {
 
     // 1. domainfüggvény: ISBN-10 vagy ISBN-13 formátum ellenőrzése
     public static boolean isValidIsbn(String isbn) {
-        return isbn.matches("^(?:\\d{10}|\\d{13})$");
+        if (isbn == null) {
+            return false;
+        }
+        String cleaned = isbn.replace("-", "").trim();
+        return cleaned.matches("^(?:\\d{10}|\\d{13})$");
     }
 
     // 2. domainfüggvény: Törölhető-e a könyv?
